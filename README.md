@@ -10,13 +10,16 @@ This Power BI case study evaluates a dataset of **10,000 banking clients** to di
 ## 🖼️ Dashboard Preview & Visual Proof
 
 ### Page 1: Executive Overview
-![Executive Overview](Screenshots/page1_executive_overview.png)
+<img width="1300" height="712" alt="page1_executive_overview" src="https://github.com/user-attachments/assets/ead52c3c-f58e-49c2-a7cc-8f9cf006cb8d" />
+
 
 ### Page 2: Demographics & Activity Segmentation
-![Demographics and Segmentation](Screenshots/page2_demographics_segmentation.png)
+<img width="1301" height="708" alt="page2_demographics_segmentation" src="https://github.com/user-attachments/assets/27d10ba4-5acc-4f5a-bd00-651c942a0ac8" />
+
 
 ### Page 3: Financial Risk & Portfolio Behavior
-![Financial Risk and Behavior](Screenshots/page3_financial_risk_behavior.png)
+<img width="1303" height="702" alt="page3_financial_risk_behavior" src="https://github.com/user-attachments/assets/f0f00dc1-7c33-46c9-99d8-a2158dfbca6a" />
+
 
 ---
 
