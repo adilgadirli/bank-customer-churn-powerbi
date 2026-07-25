@@ -93,4 +93,4 @@ bank-customer-churn-powerbi/
 │   ├── page2_demographics_segmentation.png
 │   └── page3_financial_risk_behavior.png
 │
-└── README.md                       # Business Case Study & Documentation# bank-customer-churn-powerbi
+└── README.md                       # Business Case Study & Documentation
